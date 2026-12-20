@@ -4,7 +4,8 @@
 Entry for the make.fun bounty "Wi-Fi Dies, One Sentence: The Funny
 Backup Plan". Deterministic: no network, no randomness, no clock
 reads. Writes one UTF-8 sentence (136 characters) to
-/output/entry.txt.
+/output/entry.txt. The plan treats alphabet soup as an emergency
+search engine, with the noodles blamed for buffering in Italian.
 """
 
 from pathlib import Path
